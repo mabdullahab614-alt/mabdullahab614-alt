@@ -30,14 +30,15 @@
 
 Every project below runs live. Click and try it.
 
-| Project | What it does | Result |
-|---|---|---|
-| **[NeuroScan AI](https://huggingface.co/spaces/Abdullah-Javid/brain-tumor-detector)** | Brain tumor detection from MRI (ResNet18, 4 classes) | 92.2% accuracy |
-| **[Lung Cancer Vision](https://huggingface.co/spaces/Abdullah2894830/lung-cancer-vision)** | Lung scan classifier (MobileNetV2, 3 classes) | 99.73% accuracy |
-| **[Sage AI](https://sage-ai-q9bvrp6nmajtrxp9rp9zna.streamlit.app/)** | Chat and document Q&A with RAG, voice and vision | Groq + ChromaDB |
-| **[NeuroMail AI](https://neuromail-ai-1.onrender.com)** | Email reply agent that drafts up to 30 emails at once | Llama 3.3 70B + Gmail API |
-| **[Roll Call](https://school-dropout-enrollment-tracker.vercel.app/)** | District-level tracker for out-of-school children | 25.1M children, 132+ districts |
-| **[Clinical Diagnostics Engine](https://interngrowclinicaldiagnosticsengine-fucgymvnjuquzvxxq6kxhw.streamlit.app)** | Heart disease risk prediction (tuned XGBoost) | 90% ROC-AUC |
+<div align="center">
+
+<a href="https://huggingface.co/spaces/Abdullah-Javid/brain-tumor-detector"><img src="assets/work-neuroscan.svg" alt="NeuroScan AI: brain tumor detection from MRI (ResNet18, 4 classes), 92.2% accuracy" width="412"/></a> <a href="https://huggingface.co/spaces/Abdullah2894830/lung-cancer-vision"><img src="assets/work-lung.svg" alt="Lung Cancer Vision: lung scan classifier (MobileNetV2, 3 classes), 99.73% accuracy" width="412"/></a>
+<br/>
+<a href="https://sage-ai-q9bvrp6nmajtrxp9rp9zna.streamlit.app/"><img src="assets/work-sage.svg" alt="Sage AI: chat and document Q&A with RAG, voice and vision, Groq + ChromaDB" width="412"/></a> <a href="https://neuromail-ai-1.onrender.com"><img src="assets/work-neuromail.svg" alt="NeuroMail AI: email reply agent that drafts up to 30 emails at once, Llama 3.3 70B + Gmail API" width="412"/></a>
+<br/>
+<a href="https://school-dropout-enrollment-tracker.vercel.app/"><img src="assets/work-rollcall.svg" alt="Roll Call: district-level tracker for out-of-school children, 25.1M children, 132+ districts" width="412"/></a> <a href="https://interngrowclinicaldiagnosticsengine-fucgymvnjuquzvxxq6kxhw.streamlit.app"><img src="assets/work-clinical.svg" alt="Clinical Diagnostics Engine: heart disease risk prediction (tuned XGBoost), 90% ROC-AUC" width="412"/></a>
+
+</div>
 
 <details>
 <summary><b>See all 29 live projects</b></summary>
@@ -62,17 +63,9 @@ Every project below runs live. Click and try it.
 
 ## Experience
 
-**ML Intern, FlyRank AI** &nbsp;·&nbsp; Jul to Aug 2026 &nbsp;·&nbsp; Remote<br/>
-Built and deployed computer vision and deep learning applications as part of the July 2026 cohort.
-- Cut model inference time by **35%**
-- Took applications from training to live deployment
-
-**Associate Trainee, SPHERE Consulting** &nbsp;·&nbsp; Aug to Sep 2026 &nbsp;·&nbsp; Lahore, on-site<br/>
-Worked in a public health consulting environment, taking dashboards from idea to live production with PHP and Laravel.
-- Owned the full path: UI/UX, backend, database queries, deployment and live support
-- Worked in a Git and GitHub team workflow
-
-**BS Artificial Intelligence, UMT Lahore** &nbsp;·&nbsp; 2025 to 2029
+<div align="center">
+<img src="assets/experience.svg" alt="Experience. ML Intern, FlyRank AI, Jul to Aug 2026, remote: built and deployed computer vision and deep learning applications as part of the July 2026 cohort; cut model inference time by 35%; took applications from training to live deployment. Associate Trainee, SPHERE Consulting, Aug to Sep 2026, Lahore on-site: took dashboards from idea to live production with PHP and Laravel; owned UI/UX, backend, database queries, deployment and live support; worked in a Git and GitHub team workflow. BS Artificial Intelligence, UMT Lahore, 2025 to 2029." width="860"/>
+</div>
 
 <br/>
 
