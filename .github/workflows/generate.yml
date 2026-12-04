@@ -24,6 +24,11 @@ jobs:
           GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           GH_USER: mabdullahab614-alt
         run: python scripts/generate.py
+      - name: Build activity panel from real project commits
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_USER: mabdullahab614-alt
+        run: python scripts/activity.py
       - name: Commit changes
         run: |
           git config user.name  "profile-bot"
