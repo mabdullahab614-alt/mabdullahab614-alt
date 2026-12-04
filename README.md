@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-v2.svg" alt="Abdullah Javid, AI Engineer" width="860"/>
+<img src="assets/hero-v2.svg" alt="Abdullah Javid, AI & ML Developer" width="860"/>
 
 <br/>
 
@@ -17,6 +17,12 @@
 | Image classifiers and detectors trained with PyTorch / TensorFlow and shipped as live demos. | Chat, document Q&A and email agents on Groq, ChromaDB and the Gmail API. | Next.js, FastAPI and Laravel dashboards and APIs, taken from idea to live deployment. |
 
 **Toolbox:** Python · PyTorch · TensorFlow · YOLOv8 · OpenCV · FastAPI · Next.js · TypeScript · PHP · Laravel · C++ · Groq · ChromaDB · Gradio · Streamlit
+
+**Strongest in:** Computer vision (PyTorch, YOLOv8) and LLM apps (Groq, RAG)
+
+<!-- Optional: uncomment to show your hackathon work
+**Recent:** Built *Sehat Saathi*, an Urdu-first health navigator, at the STCS AI Hackathon, Minhaj University Lahore (Nov 2026)
+-->
 
 <br/>
 
@@ -57,10 +63,14 @@ Every project below runs live. Click and try it.
 ## Experience
 
 **ML Intern, FlyRank AI** &nbsp;·&nbsp; Jul to Aug 2026 &nbsp;·&nbsp; Remote<br/>
-Built and deployed deep learning and computer vision applications as part of the July 2026 cohort, and cut model inference time by 35%.
+Built and deployed computer vision and deep learning applications as part of the July 2026 cohort.
+- Cut model inference time by **35%**
+- Took applications from training to live deployment
 
 **Associate Trainee, SPHERE Consulting** &nbsp;·&nbsp; Aug to Sep 2026 &nbsp;·&nbsp; Lahore, on-site<br/>
-Took dashboards from idea to live production in a public health consulting environment using PHP and Laravel: UI/UX, backend, database queries, Git and GitHub, deployment, and live support.
+Worked in a public health consulting environment, taking dashboards from idea to live production with PHP and Laravel.
+- Owned the full path: UI/UX, backend, database queries, deployment and live support
+- Worked in a Git and GitHub team workflow
 
 **BS Artificial Intelligence, UMT Lahore** &nbsp;·&nbsp; 2025 to 2029
 
@@ -74,4 +84,4 @@ I take on freelance AI projects and internships: model training, LLM apps, and g
 
 <br/>
 
-<sub>All Rights Reserved © 2026 Abdullah Javid. Code, designs and models in my repositories are shown for portfolio purposes. Please ask before reusing anything.</sub>
+<sub>© 2026 Abdullah Javid. Projects are open for learning and feedback. If you'd like to reuse code or models, please message me first.</sub>
